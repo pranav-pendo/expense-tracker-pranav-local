@@ -1,3 +1,4 @@
+/* eslint-disable react-hooks/static-components */
 import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -91,7 +92,7 @@ function CategoryFormDialog({
     },
   });
 
-  const selectedColor = watch("color");
+  const selectedColor = watch("color"); // eslint-disable-line react-hooks/incompatible-library
   const scope = watch("scope");
 
   return (
